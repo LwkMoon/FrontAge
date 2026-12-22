@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Frontage" width="100%" />
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset=".github/banner/banner-phone-dark.svg"><source media="(max-width:600px)" srcset=".github/banner/banner-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset=".github/banner/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset=".github/banner/banner-light.svg"><img src=".github/banner/banner-dark.svg" width="100%" alt="FrontAge: Generates polished starter sites for businesses, portfolios and dashboards."></picture>
 
 ### Business details in. A polished site out.
 
